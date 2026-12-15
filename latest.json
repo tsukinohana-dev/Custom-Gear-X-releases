@@ -1,0 +1,16 @@
+{
+  "version": "0.7.0",
+  "label": "0.7.0-alpha",
+  "notes": "### Aggiunto\n- **Video e GIF per i social:** tra i formati delle anteprime ci sono anche MP4 e GIF.\n- **Filigrana dietro l'oggetto:** in Impostazioni › Filigrana si sceglie se metterla davanti o dietro il componente, sopra lo sfondo.\n- **Salva progetto (app per computer):** la prima volta ⌘S / Ctrl+S chiede dove creare il file .cgxproj, poi aggiorna sempre quello, anche dopo aver riaperto l'app.\n- **Aggiornamenti (app per computer):** all'avvio l'app controlla se c'è una versione nuova e mostra cosa cambia.\n- **Annullare un'esportazione:** mentre l'esportazione è in corso, \"Annulla\" la ferma; per i video si vede anche la percentuale.\n### Corretto\n- **Font installati su macOS:** comparivano nell'elenco ma il testo restava con il font dell'app, perché la finestra di macOS usa solo i font di sistema.\n- **Elenco dei font:** nell'app per computer si prepara appena c'è un testo, invece che all'apertura del menu.\n- **⌘S / Ctrl+S mentre si scrive in un campo:** salva il progetto, con il valore appena scritto; prima non faceva nulla, o nel browser salvava la pagina.",
+  "pub_date": "2026-12-15T10:28:25.339Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc1dpM1EvOEp1bTd2QjRpajl3S2VNbjdjUy91VkZSNEFGdXdUbFFZcm9EVjFhMUFRMEdsMXp2ZWMwd0JzSGZoa2w5MzN6T00wS0U4TkNmeTZjMWN0ZlU3dWl0UnMxcVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMwMzgwCWZpbGU6Q3VzdG9tIEdlYXIgWC5hcHAudGFyLmd6CXZlcnNpb246MC43LjAKdmRLcHJyYXoxYkc5bjFjVmoyb1loSEw0eWFtam05bEc5UlJwODB4c0RqK0dkSHdhSXAzSWJtQTEzMDc0eXBXSkJBcEpUR3BGWkVqNlhqRUMxNVhSQ0E9PQo=",
+      "url": "https://github.com/tsukinohana-dev/Custom-Gear-X-releases/releases/download/v0.7.0-alpha/Custom-Gear-X_0.7.0-alpha_macOS_Apple-Silicon.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc1dpM1EvOEp1bTJkcDJGcXFUVjlHbDNFSHd0Mnh1aitWOWFiMy9WbmpzejVCYzFHM0VKcXdPdmNXZW5GMlRkMGhVTlg5MjNzWkZmK1I1eXY2bDlYYTRpenJYelRMUVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMwNTA0CWZpbGU6Q3VzdG9tIEdlYXIgWF8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKMTk5SDVZc1RQQ1lWUTRJdU5aQ2FLSk1TcmYxNEhNbko3Y3JTM3R3QnNWNERISDBIait6WG5aT3Q0UHloU2x2ODJ6c281aXNTZTFqeEFwWkg4NCs5Q2c9PQo=",
+      "url": "https://github.com/tsukinohana-dev/Custom-Gear-X-releases/releases/download/v0.7.0-alpha/Custom-Gear-X_0.7.0-alpha_Windows_x64-setup.exe"
+    }
+  }
+}
